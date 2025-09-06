@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My favorite hobby: Playing Games. Learn why I enjoy gaming and the types of games I play.">
+    <title>My Hobby - Playing Games</title>
+    
+ 
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #1a1a2e;
+            color: #f1f1f1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #ffcc00;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px #000;
+        }
+
+        h2 {
+            color: #00ffcc;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            margin: 20px 0;
+            max-width: 600px;
+        }
+
+        button {
+            background-color: #00aaff;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            margin: 10px;
+            font-size: 1em;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #0077cc;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+            margin-top: 20px;
+        }
+
+        ul li {
+            background: #16213e;
+            margin: 8px auto;
+            padding: 10px;
+            width: 250px;
+            border-radius: 6px;
+            font-size: 1.1em;
+            text-align: center;
+        }
+
+        img {
+            margin-top: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+            max-width: 90%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>My Favorite Hobby: Playing Games</h1>
+    <h2>Why I Love Gaming</h2>
+
+    <p id="myParagraph">I enjoy playing video games in my free time.</p>
+
+    <button onclick="changeText()">Change Text</button>
+    <button onclick="addListItem()">Add List Item</button>
+    <button onclick="removeElement()">Remove Element</button>
+
+    <ul id="myList">
+        <li>Action Games</li>
+        <li>Strategy Games</li>
+        <li>Rpg Games</li>
+    </ul>
+
+
+   
+    <script src="script.js"></script>
+</body>
+</html>
